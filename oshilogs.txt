@@ -12,51 +12,53 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Novia =====
-[1]Novia       |01:51:36 | 04-12-2026| login OK @zvnovia | score=3890 rank=1752
-[1]Novia       |01:51:36 | 04-12-2026| serverTime=2026-12-04T01:51:36.000Z local=2026-12-04T01:51:36.977Z
+[1]Novia       |08:52:40 | 05-12-2026| login OK @zvnovia | score=3980 rank=1628
+[1]Novia       |08:52:40 | 05-12-2026| serverTime=2026-12-05T08:52:40.000Z local=2026-12-05T08:52:40.932Z
 --> [1]Novia menjalankan: Claim Daily
-[1]Novia       |01:51:38 | 04-12-2026| daily: OK +10 poin score=3900
---> [1]Novia menjalankan: Auto All Tasks (8 pending)
-[1]Novia       |01:51:39 | 04-12-2026| [1/8] 3379893a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/zvnovia/status/2128668216688213506
-[1]Novia       |01:51:39 | 04-12-2026| delay 10s...
-[1]Novia       |01:51:50 | 04-12-2026| [2/8] 02cbdcdb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/zvnovia/status/2128668021412348821
-[1]Novia       |01:51:50 | 04-12-2026| delay 10s...
-[1]Novia       |01:52:01 | 04-12-2026| [3/8] ed86e1df (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/zvnovia/status/2128668181393414287
-[1]Novia       |01:52:01 | 04-12-2026| delay 10s...
-[1]Novia       |01:52:13 | 04-12-2026| [4/8] 8e6c8efc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/zvnovia/status/2128668328920629252
-[1]Novia       |01:52:13 | 04-12-2026| delay 10s...
-[1]Novia       |01:52:24 | 04-12-2026| [5/8] 07cfe51e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/zvnovia/status/2128668106984814334
-[1]Novia       |01:52:24 | 04-12-2026| delay 10s...
-[1]Novia       |01:52:35 | 04-12-2026| [6/8] 6b5a5fa1 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/zvnovia/status/2128668393483559139
-[1]Novia       |01:52:35 | 04-12-2026| delay 10s...
-[1]Novia       |01:52:46 | 04-12-2026| [7/8] 230fa3a0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/zvnovia/status/2128668205280995605
-[1]Novia       |01:52:46 | 04-12-2026| delay 10s...
-[1]Novia       |01:52:58 | 04-12-2026| [8/8] ea5cf843 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212854942914599 | proof=https://x.com/zvnovia/status/2128668554816195562
-[1]Novia       |01:52:58 | 04-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Novia       |01:52:59 | 04-12-2026| [1/1] 3379893a (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"3379893a-e3be-49c0-bc5f-31b9ca24b231","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128549429145993 | proof=https://x.com/zvnovia/status/2128668351056392170
+[1]Novia       |08:52:42 | 05-12-2026| daily: OK +10 poin score=3990
+--> [1]Novia menjalankan: Auto All Tasks (10 pending)
+[1]Novia       |08:52:44 | 05-12-2026| [1/10] 3f921100 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3f921100-fa01-45b8-85c1-3d61964b22ee","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212907722247262 | proof=https://x.com/zvnovia/status/2129136592158792419
+[1]Novia       |08:52:44 | 05-12-2026| delay 10s...
+[1]Novia       |08:52:55 | 05-12-2026| [2/10] b806019c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3f921100-fa01-45b8-85c1-3d61964b22ee","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212907722247262 | proof=https://x.com/zvnovia/status/2129136514503473478
+[1]Novia       |08:52:55 | 05-12-2026| delay 10s...
+[1]Novia       |08:53:07 | 05-12-2026| [3/10] 6336439d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3f921100-fa01-45b8-85c1-3d61964b22ee","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212907722247262 | proof=https://x.com/zvnovia/status/2129136635327918955
+[1]Novia       |08:53:07 | 05-12-2026| delay 10s...
+[1]Novia       |08:53:18 | 05-12-2026| [4/10] fbed8b9e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3f921100-fa01-45b8-85c1-3d61964b22ee","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212907722247262 | proof=https://x.com/zvnovia/status/2129136532606157790
+[1]Novia       |08:53:18 | 05-12-2026| delay 10s...
+[1]Novia       |08:53:30 | 05-12-2026| [5/10] bd9297c5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3f921100-fa01-45b8-85c1-3d61964b22ee","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212907722247262 | proof=https://x.com/zvnovia/status/2129136706674493414
+[1]Novia       |08:53:30 | 05-12-2026| delay 10s...
+[1]Novia       |08:53:42 | 05-12-2026| [6/10] 46c286f4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3f921100-fa01-45b8-85c1-3d61964b22ee","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212907722247262 | proof=https://x.com/zvnovia/status/2129136721327876671
+[1]Novia       |08:53:42 | 05-12-2026| delay 10s...
+[1]Novia       |08:53:53 | 05-12-2026| [7/10] 6f902677 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3f921100-fa01-45b8-85c1-3d61964b22ee","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212907722247262 | proof=https://x.com/zvnovia/status/2129136560659600919
+[1]Novia       |08:53:53 | 05-12-2026| delay 10s...
+[1]Novia       |08:54:05 | 05-12-2026| [8/10] 8d90e373 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3f921100-fa01-45b8-85c1-3d61964b22ee","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212907722247262 | proof=https://x.com/zvnovia/status/2129136722180769151
+[1]Novia       |08:54:05 | 05-12-2026| delay 10s...
+[1]Novia       |08:54:16 | 05-12-2026| [9/10] 70790657 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3f921100-fa01-45b8-85c1-3d61964b22ee","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212907722247262 | proof=https://x.com/zvnovia/status/2129136969175319579
+[1]Novia       |08:54:16 | 05-12-2026| delay 10s...
+[1]Novia       |08:54:28 | 05-12-2026| [10/10] 1239d05e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"3f921100-fa01-45b8-85c1-3d61964b22ee","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212907722247262 | proof=https://x.com/zvnovia/status/2129136769811433529
+[1]Novia       |08:54:28 | 05-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Novia       |08:54:30 | 05-12-2026| [1/1] 3f921100 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"3f921100-fa01-45b8-85c1-3d61964b22ee","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2129077222472622 | proof=https://x.com/zvnovia/status/2129136755423925467
 --> [1]Novia menjalankan: Watch Anime
-[1]Novia       |01:52:59 | 04-12-2026| watch: semua video sudah completed
+[1]Novia       |08:54:31 | 05-12-2026| watch: semua video sudah completed
 --> [1]Novia menjalankan: Read Article
-[1]Novia       |01:52:59 | 04-12-2026| news: 35/38 artikel selesai dibaca
-[1]Novia       |01:53:00 | 04-12-2026| mint eligibility: {"userId":"1616627532513808384","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@znovia","status":"submitted","revision":"39b09857-b204-4a31-a56f-8009fce42d11","
-[1]Novia       |01:53:06 | 04-12-2026| news [1/3] oshi-claim-how-to-2026-12: OK completed=36
-[1]Novia       |01:53:13 | 04-12-2026| news [2/3] oshi-cashtag-on-x-2026-12: OK completed=37
-[1]Novia       |01:53:21 | 04-12-2026| news [3/3] oshi-cashback-swap-2026-12: OK completed=38
+[1]Novia       |08:54:31 | 05-12-2026| news: 38/38 artikel selesai dibaca
+[1]Novia       |08:54:32 | 05-12-2026| mint eligibility: {"userId":"1616627532513808384","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@znovia","status":"submitted","revision":"39b09857-b204-4a31-a56f-8009fce42d11","
+[1]Novia       |08:54:32 | 05-12-2026| news: semua artikel sudah dibaca
 --> [1]Novia menjalankan: Quiz Anime
 --> [1]Novia menjalankan: Music Missions (realtime, bisa lama!)
-[1]Novia       |01:53:24 | 04-12-2026| music: kedua misi sudah tercapai, stop
-[1]Novia       |01:53:24 | 04-12-2026| mission music-listens-10: sudah diklaim
-[1]Novia       |01:53:24 | 04-12-2026| mission music-minutes-30: sudah diklaim
-[1]Novia       |01:53:24 | 04-12-2026| mission anime-completed-3: sudah diklaim
+[1]Novia       |08:54:33 | 05-12-2026| music: kedua misi sudah tercapai, stop
+[1]Novia       |08:54:34 | 05-12-2026| mission music-listens-10: sudah diklaim
+[1]Novia       |08:54:34 | 05-12-2026| mission music-minutes-30: sudah diklaim
+[1]Novia       |08:54:34 | 05-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Novia menjalankan: Claim Missions
-[1]Novia       |01:53:24 | 04-12-2026| mission music-listens-10: sudah diklaim
-[1]Novia       |01:53:24 | 04-12-2026| mission music-minutes-30: sudah diklaim
-[1]Novia       |01:53:24 | 04-12-2026| mission anime-completed-3: sudah diklaim
+[1]Novia       |08:54:34 | 05-12-2026| mission music-listens-10: sudah diklaim
+[1]Novia       |08:54:34 | 05-12-2026| mission music-minutes-30: sudah diklaim
+[1]Novia       |08:54:34 | 05-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Novia menjalankan: Check Eligibility
 
 --- eligibility [1]Novia ---
-  @zvnovia | score=3890 rank=1752
-  tasks    [############--------] 13/21
+  @zvnovia | score=3980 rank=1628
+  tasks    [#######-------------] 5/15
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -67,17 +69,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Novia menjalankan: Read Manga
-[1]Novia       |01:53:26 | 04-12-2026| manga: 0/13 chapter belum completed
+[1]Novia       |08:54:36 | 05-12-2026| manga: 0/13 chapter belum completed
 --> [1]Novia menjalankan: Get Gift
-[1]Novia       |01:53:28 | 04-12-2026| gift: 3/12 belum diterima
-[1]Novia       |01:53:28 | 04-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Novia       |01:53:30 | 04-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Novia       |01:53:33 | 04-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Novia       |08:54:38 | 05-12-2026| gift: 3/12 belum diterima
+[1]Novia       |08:54:39 | 05-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Novia       |08:54:41 | 05-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Novia       |08:54:44 | 05-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Novia menjalankan: Setup Profile
-[1]Novia       |01:53:35 | 04-12-2026| profile: bio="https://x.com/zvnovia" fav=yuki rewardAt=1791681967
-[1]Novia       |01:53:35 | 04-12-2026| profile: bonus sudah diklaim, skip
+[1]Novia       |08:54:47 | 05-12-2026| profile: bio="https://x.com/zvnovia" fav=yuki rewardAt=1791681967
+[1]Novia       |08:54:47 | 05-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Novia menjalankan: Bind Wallet
-[1]Novia       |01:53:36 | 04-12-2026| wallet: sudah terikat 6vdkiWrwbm... (solana)
+[1]Novia       |08:54:47 | 05-12-2026| wallet: sudah terikat 6vdkiWrwbm... (solana)
 
 == RINGKASAN ==
-- Novia: daily=claimed | tasks OK 9/9 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 3 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Novia: daily=claimed | tasks OK 11/11 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
